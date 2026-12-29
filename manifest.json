@@ -1,0 +1,33 @@
+{
+  "id": "/swa-railway-app/",
+  "name": "SWA RAILWAY – Study Library",
+  "short_name": "SWA RAILWAY",
+  "description": "Railway परीक्षा की तैयारी के लिए आपकी अध्ययन लाइब्रेरी",
+  "lang": "hi",
+  "start_url": "/swa-railway-app/",
+  "scope": "/swa-railway-app/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#080b12",
+  "theme_color": "#080b12",
+  "icons": [
+    {
+      "src": "/swa-railway-app/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/swa-railway-app/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/swa-railway-app/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
